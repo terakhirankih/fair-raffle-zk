@@ -1,0 +1,14 @@
+[package]
+name = "zk-program"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# NOTE: Use exact versions compatible with your environment.
+# sp1-zkvm is required for writing programs
+sp1-zkvm = "5"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+blake3 = "1"
+rand = "0.8"
+rand_chacha = "0.3"

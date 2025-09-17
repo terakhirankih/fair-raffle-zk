@@ -1,0 +1,12 @@
+[package]
+name = "FairRaffle"
+version = "0.0.1"
+
+[addresses]
+# Replace with your addresses
+RAFFLE = "0x0"
+PUBLISHER = "0x0"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "main" }
+sp1-sui = { git = "https://github.com/SoundnessLabs/sp1-sui.git", rev = "main" }
